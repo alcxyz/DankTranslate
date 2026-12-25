@@ -2,7 +2,7 @@
 
 ## Development setup
 
-Prerequisites: [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) >= 1.4.0, [translate-shell](https://github.com/soimort/translate-shell)
+Prerequisites: [Dux Shell (DMS)](https://github.com/duxlabs-dev/dux-shell) >= 2.0.0, [translate-shell](https://github.com/soimort/translate-shell)
 
 ```bash
 git clone https://github.com/alcxyz/DankTranslate.git
@@ -12,7 +12,8 @@ cd DankTranslate
 For development, symlink the plugin into the DMS plugins directory:
 
 ```bash
-ln -s "$(pwd)" ~/.config/DankMaterialShell/plugins/DankTranslate
+mkdir -p ~/.config/dms/plugins
+ln -s "$(pwd)" ~/.config/dms/plugins/DankTranslate
 ```
 
 Reload after changes:

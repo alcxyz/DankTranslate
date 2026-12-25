@@ -1,6 +1,10 @@
 # DankTranslate
 
-A launcher plugin for [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) that translates text between languages using [translate-shell](https://github.com/soimort/translate-shell).
+A launcher plugin for [Dux Shell (DMS, formerly DankMaterialShell)](https://github.com/duxlabs-dev/dux-shell) that translates text between languages using [translate-shell](https://github.com/soimort/translate-shell).
+
+Requires DMS 2.0 or newer. On DMS 1.x use
+[0.1.4](https://github.com/alcxyz/DankTranslate/releases/tag/v0.1.4), the last version that
+supports it.
 
 ![Screenshot](docs/screenshot.png)
 
@@ -33,7 +37,7 @@ programs.dank-material-shell.plugins.dankTranslate = {
 
 ### Manual
 
-Copy the plugin directory to `~/.config/DankMaterialShell/plugins/DankTranslate/`.
+Copy the plugin directory to `~/.config/dms/plugins/DankTranslate/`.
 For an identifiable development build, stage `dist/dev` first and copy
 `dist/dev/share/dms-plugins/DankTranslate/` instead of the raw checkout.
 

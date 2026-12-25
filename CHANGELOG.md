@@ -6,6 +6,10 @@ as its GitHub release notes.
 
 ## [Unreleased]
 
+### Changed
+
+- **Requires DMS 2.0 or newer.** The plugin now uses the widgets that replaced the deprecated ones ([#15](https://github.com/alcxyz/DankTranslate/pull/15) by bbedward) and its settings page does not open on DMS 1.x. If you are still on 1.x, stay on [0.1.4](https://github.com/alcxyz/DankTranslate/releases/tag/v0.1.4) and do not update the plugin: the DMS 1.x plugin manager always installs the newest version.
+
 ## [0.1.4] - 2026-09-20
 
 - Added a packaged build-identity workflow: development installs (Nix or the `scripts/package.py` helper) now stamp their `plugin.json` with a `X.Y.Z-dev.<commit>` version (with a `.dirty` suffix for uncommitted changes) instead of silently reusing the release version. Release packages still require a clean checkout at the exact `vX.Y.Z` tag, and the README documents how to stage an identifiable dev build with `python3 scripts/package.py --output dist/dev`.
